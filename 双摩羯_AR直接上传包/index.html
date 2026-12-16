@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#11100e">
+  <meta name="description" content="双摩羯传统纹样 AR 互动展览">
+  <title>双摩羯 · 纹样复生 AR</title>
+  <script type="module" crossorigin src="./assets/main-CA70GPgG.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-B5Qt9EMX.js">
+  <link rel="stylesheet" crossorigin href="./assets/main-jq5Z8AfT.css">
+</head>
+<body>
+  <main class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="双摩羯 AR 首页"><span class="brand-mark">雙</span><span>纹样复生 <i>AR EXPERIENCE</i></span></a>
+      <span class="edition">非遗纹样 · 数字新生</span>
+    </header>
+    <section class="intro" id="intro">
+      <div class="eyebrow"><span></span> INTERACTIVE POSTER · 2026</div>
+      <h1>让古老纹样<br><em>从纸上生长。</em></h1>
+      <p class="lede">对准任意一张双摩羯系列海报，开启一场跃出纸面的纹样奇遇。</p>
+      <div class="poster-list" aria-label="支持识别的四张海报">
+        <button class="poster-chip active" data-index="0"><b>01</b><span>摩羯纹</span></button>
+        <button class="poster-chip" data-index="1"><b>02</b><span>宝珠纹</span></button>
+        <button class="poster-chip" data-index="2"><b>03</b><span>团花纹</span></button>
+        <button class="poster-chip" data-index="3"><b>04</b><span>瓣沿纹</span></button>
+      </div>
+      <button class="start-button" id="start-button"><span class="scan-icon">⌗</span><span>开启 AR 探索</span><span class="arrow">↗</span></button>
+      <p class="hint"><span class="hint-dot"></span> 扫码后会自动请求相机 · 首次仅需允许一次</p>
+    </section>
+    <section class="camera-view" id="camera-view" aria-live="polite" hidden>
+      <div class="camera-head"><button id="close-button" aria-label="关闭相机">×</button><span>双摩羯 · AR 纹样实验室</span><span class="live-pill"><i></i> LIVE</span></div>
+      <div id="ar-container"></div>
+      <div class="scan-guide" id="scan-guide"><div class="scan-frame"><i></i><i></i><i></i><i></i><span>将海报放入框内</span></div><p>缓慢移动手机，寻找纹样图案</p></div>
+      <div class="detected" id="detected" hidden><span class="detected-icon">✳</span><span><b id="detected-title">摩羯纹已识别</b><small>轻触画面 · 感受纹样跃动</small></span></div>
+      <button class="flip-button" id="flip-button" aria-label="切换摄像头">↻</button>
+    </section>
+    <footer class="footer"><span>以纹为媒 · 以光为引</span><span>双摩羯系列视觉实验 <i>✳</i></span></footer>
+  </main>
+</body>
+</html>

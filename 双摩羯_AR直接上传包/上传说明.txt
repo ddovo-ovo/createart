@@ -1,0 +1,6 @@
+﻿这是手机 AR 的纯上传目录。
+
+只需上传：index.html、targets.mind、assets 文件夹。
+不要改文件名，不要漏掉 targets.mind 和 assets 文件夹。
+二维码地址建议填写：你的 HTTPS 首页地址/?auto=1
+扫码后会自动打开相机 AR；首次使用仍需点击允许相机权限。
